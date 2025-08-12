@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Rudnik Soluções e Tecnologia — Perfil (CNPJ 28.376.254/0001-28)</title>
+  <style>
+    :root{
+      --accent:#0b76d1;
+      --bg:#f6f8fb;
+      --text:#0b1720;
+      --card:#ffffff;
+      --muted:#6b7280;
+      --maxw:1000px;
+    }
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,Arial;line-height:1.5;color:var(--text);background:var(--bg);margin:0;padding:24px;display:flex;justify-content:center}
+    .wrap{max-width:var(--maxw);width:100%;}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+    .logo{width:68px;height:68px;background:linear-gradient(135deg,var(--accent),#12b886);border-radius:12px;display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    h1{margin:0;font-size:1.25rem}
+    p.lead{margin:4px 0 0;color:var(--muted)}
+    nav{display:flex;gap:8px;flex-wrap:wrap;margin:14px 0}
+    button.navbtn{background:transparent;border:1px solid #dbe6f2;padding:8px 12px;border-radius:10px;cursor:pointer}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(11,23,32,0.06);margin-bottom:12px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .full{grid-column:1/-1}
+    .meta{font-size:0.9rem;color:var(--muted)}
+    .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+    .btn{background:var(--accent);color:white;border:none;padding:10px 14px;border-radius:10px;cursor:pointer}
+    .btn.alt{background:transparent;color:var(--accent);border:1px solid rgba(11,118,209,0.14)}
+    footer{font-size:0.85rem;color:var(--muted);text-align:center;margin-top:18px}
+    /* modal */
+    .modal-back{position:fixed;inset:0;background:rgba(5,10,15,0.45);display:none;align-items:center;justify-content:center;padding:20px}
+    .modal{background:var(--card);max-width:720px;width:100%;border-radius:12px;padding:16px}
+    .close{float:right;background:transparent;border:none;font-size:18px;cursor:pointer}
+    details{padding:8px 0}
+    @media(max-width:720px){.grid{grid-template-columns:1fr}}
+    pre {background:#0b172033;padding:12px;border-radius:8px;overflow:auto}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">R</div>
+      <div>
+        <h1>Rudnik Soluções e Tecnologia</h1>
+        <p class="lead">RUDNIK COMÉRCIO VAREJISTA E ATACADISTA DE MÁQUINAS AGRÍCOLAS LTDA — CNPJ 28.376.254/0001-28</p>
+        <div class="meta">Sede: Santa Terezinha — SC · Especialidade: Energia Solar / Varejo e atacado de máquinas</div>
+      </div>
+    </header>
+
+    <nav>
+      <button class="navbtn" data-target="sobre">Sobre / Dados Cadastrais</button>
+      <button class="navbtn" data-target="servicos">Serviços</button>
+      <button class="navbtn" data-target="contato">Contato</button>
+      <button class="navbtn" data-target="documentos">Documentos / PDFs</button>
+      <button class="navbtn" data-target="mapa">Localização / Mapa</button>
+      <button class="navbtn" data-target="legal">Legal / Cadastro</button>
+    </nav>
+
+    <!-- HERO / CTA -->
+    <section id="hero" class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <h2 style="margin:0">Perfil público e contato rápido</h2>
+          <p class="meta" style="margin-top:6px">Página gerada automaticamente com informações públicas associadas ao CNPJ <strong>28.376.254/0001-28</strong>.</p>
+        </div>
+        <div class="actions">
+          <button class="btn" onclick="document.getElementById('contato').scrollIntoView({behavior:'smooth'})">Entrar em contato</button>
+          <button class="btn alt" onclick="openModal('todosDados')">Exportar JSON</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE / DADOS -->
+    <section id="sobre" class="card">
+      <h3>Sobre / Dados empresariais</h3>
+      <div class="grid">
+        <div>
+          <p><strong>Razão Social:</strong> RUDNIK COMÉRCIO VAREJISTA E ATACADISTA DE MÁQUINAS AGRÍCOLAS LTDA</p>
+          <p><strong>Nome fantasia:</strong> Rudnik Soluções e Tecnologia</p>
+          <p><strong>CNPJ:</strong> 28.376.254/0001-28</p>
+        </div>
+        <div>
+          <p><strong>Situação cadastral:</strong> Ativa</p>
+          <p><strong>Data de abertura:</strong> 09/08/2017</p>
+          <p><strong>Capital social (reportado):</strong> R$ 500.000,00</p>
+        </div>
+
+        <div class="full">
+          <hr/>
+          <p class="meta">Fontes: site oficial da empresa e consultas públicas (Receita/agregadores de CNPJ). Consulte os links originais para validar / baixar documentos oficiais.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="card">
+      <h3>Serviços / Áreas de atuação</h3>
+      <ul>
+        <li>Projetos e implantação de sistemas de energia solar (residencial, comercial e industrial)</li>
+        <li>Comércio varejista e atacadista de máquinas agrícolas e peças</li>
+        <li>Consultoria em eficiência energética para propriedades rurais e indústrias</li>
+      </ul>
+      <details>
+        <summary>Mais detalhes / cases (exibir)</summary>
+        <p class="meta">Use esta área para inserir textos, imagens de projetos, depoimentos, e PDFs de orçamentos e relatórios técnicos.</p>
+      </details>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="card">
+      <h3>Contato</h3>
+      <div class="grid">
+        <div>
+          <p><strong>Email:</strong> <a href="mailto:matriz@rudniksolucoes.com.br">matriz@rudniksolucoes.com.br</a></p>
+          <p><strong>Telefone:</strong> (47) 3556-0018</p>
+          <p><strong>WhatsApp / Comercial:</strong> (47) 3556-0018 (verificar nº atual)</p>
+        </div>
+        <div>
+          <p><strong>Endereço sede:</strong><br/>Rua Brunislau Blonkovski, 786 — Centro, Santa Terezinha — SC, CEP 89199-000</p>
+          <p><strong>Redes sociais:</strong> Instagram / Facebook / LinkedIn / YouTube (links no site oficial)</p>
+        </div>
+      </div>
+      <div style="margin-top:10px">
+        <button class="btn" onclick="window.open('https://rudniksolucoes.com.br','_blank')">Visitar site oficial</button>
+      </div>
+    </section>
+
+    <!-- DOCUMENTOS -->
+    <section id="documentos" class="card">
+      <h3>Documentos públicos encontrados</h3>
+      <ul>
+        <li>Impugnação / processo administrativo (ex.: documento PDF em site municipal) — arquivo público.</li>
+        <li>Páginas de listagem de CNPJ e consulta pública (dados cadastrais resumidos).</li>
+      </ul>
+      <p class="meta">Se você quiser, posso embutir os PDFs aqui (preview) ou gerar uma área de downloads. Envie os arquivos que quer publicar ou autorize que eu faça download dos PDFs públicos.</p>
+    </section>
+
+    <!-- MAPA -->
+    <section id="mapa" class="card">
+      <h3>Localização</h3>
+      <p class="meta">Rua Brunislau Blonkovski, 786 — Centro, Santa Terezinha — SC</p>
+      <div style="height:320px;border-radius:10px;overflow:hidden;background:#e9eef6;display:flex;align-items:center;justify-content:center">
+        <p class="meta">Mapa interativo aqui — substitua por iframe do Google Maps se quiser (embed URL do Maps público).</p>
+      </div>
+    </section>
+
+    <!-- LEGAL -->
+    <section id="legal" class="card">
+      <h3>Legal / Observações</h3>
+      <p>Dados extraídos de fontes públicas e do site oficial da empresa. Para fins legais ou contratuais, use cópias oficiais da Receita Federal, junta comercial ou certidões atualizadas.</p>
+      <details>
+        <summary>Dados brutos (JSON) — abrir</summary>
+        <pre id="jsonArea">// JSON gerado dinamicamente — clique em "Exportar JSON" para abrir modal</pre>
+      </details>
+    </section>
+
+    <footer class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© Dados públicos — página gerada</div>
+        <div class="meta">Fontes primárias: site oficial da Rudnik e consultas públicas. Ver referências no topo.</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Modal / Export JSON -->
+  <div id="modal" class="modal-back" onclick="closeModal()">
+    <div class="modal" onclick="event.stopPropagation()">
+      <button class="close" onclick="closeModal()">✕</button>
+      <h3>Exportar dados (JSON)</h3>
+      <p class="meta">JSON contendo os principais campos públicos encontrados. Baixe ou copie conforme necessário.</p>
+      <pre id="jsonExport" style="max-height:320px;overflow:auto"></pre>
+      <div style="margin-top:12px;display:flex;gap:8px">
+        <button class="btn" onclick="downloadJSON()">Baixar JSON</button>
+        <button class="btn alt" onclick="copyJSON()">Copiar para área de transferência</button>
+      </div>
+    </div>
+  </div>
+
+<script>
+  // Dados coletados (preencher / editar conforme queira)
+  const company = {
+    razao_social: "RUDNIK COMÉRCIO VAREJISTA E ATACADISTA DE MÁQUINAS AGRÍCOLAS LTDA",
+    nome_fantasia: "Rudnik Soluções e Tecnologia",
+    cnpj: "28.376.254/0001-28",
+    cnpj_numeric: "28376254000128",
+    situacao: "ATIVA",
+    abertura: "2017-08-09",
+    capital_social: "R$ 500.000,00",
+    endereco: {
+      logradouro: "Rua Brunislau Blonkovski, 786",
+      bairro: "Centro",
+      municipio: "Santa Terezinha",
+      estado: "SC",
+      cep: "89199-000"
+    },
+    contato: {
+      email: "matriz@rudniksolucoes.com.br",
+      telefone: "(47) 3556-0018"
+    },
+    fontes: [
+      "https://rudniksolucoes.com.br",
+      "https://casadosdados.com.br/solucao/cnpj/rudnik-comercio-varejista-e-atacadista-de-maquinas-agricolas-ltda-28376254000128",
+      "https://cnpj.ohub.com.br/cnpj/28376254000128",
+      "Documento público (PDF municipal) — impugnação (ex.: timbo.sc.gov.br/...)"
+    ]
+  };
+
+  // preencher JSON area
+  function openModal(id){
+    document.getElementById('modal').style.display = 'flex';
+    document.getElementById('jsonExport').textContent = JSON.stringify(company,null,2);
+    document.getElementById('jsonArea').textContent = JSON.stringify(company,null,2);
+  }
+  function closeModal(){ document.getElementById('modal').style.display = 'none'; }
+
+  function downloadJSON(){
+    const blob = new Blob([JSON.stringify(company,null,2)], {type:'application/json'});
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = 'rudnik_cnpj_28376254000128.json'; a.click();
+    URL.revokeObjectURL(url);
+  }
+  function copyJSON(){
+    navigator.clipboard.writeText(JSON.stringify(company,null,2)).then(()=>alert('JSON copiado!'));
+  }
+
+  // navegação dos botões
+  document.querySelectorAll('.navbtn').forEach(b=>{
+    b.addEventListener('click', ()=> {
+      const tgt = b.getAttribute('data-target');
+      const el = document.getElementById(tgt);
+      if(el) el.scrollIntoView({behavior:'smooth'});
+    });
+  });
+
+  // preencher o campo JSON resumido
+  document.getElementById('jsonArea').textContent = JSON.stringify(company,null,2);
+</script>
+</body>
+</html>
